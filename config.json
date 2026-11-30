@@ -1,0 +1,36 @@
+{
+  "simulator_seed": 20260922,
+  "reference": "data/real.json",
+  "comparisons": {
+    "sim": "data/sim.json",
+    "draft": "data/draft.json",
+    "deepsyn": "data/deepsyn.json"
+  },
+  "extractor": "J1",
+  "judges": {
+    "J1": {
+      "provider": "deepseek",
+      "base_url": "https://api.deepseek.com",
+      "key_env": "DEEPSEEK_API_KEY",
+      "model": "deepseek-v4-pro",
+      "params": {"temperature": 0}
+    },
+    "J2": {
+      "provider": "dashscope",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "key_env": "DASHSCOPE_API_KEY",
+      "model": "qwen3.8-max-0902",
+      "params": {"temperature": 0, "seed": 20261129, "enable_thinking": false}
+    }
+  },
+  "replicates": 3,
+  "embedding": {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "key_env": "DASHSCOPE_API_KEY",
+    "model": "qwen3.7-text-embedding"
+  },
+  "article_score_weights": {"elements": 0.6, "direction": 0.2, "instrument": 0.2},
+  "bands": [[80, "一致"], [50, "部分一致"], [0, "差异较大"]],
+  "coverage_threshold": 0.5,
+  "composite_weights": {"semantic": 0.25, "coverage": 0.25, "structure": 0.25, "lexical": 0.25}
+}

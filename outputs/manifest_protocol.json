@@ -1,0 +1,17 @@
+{
+ "frozen_at": "2026-11-29T18:07:10+08:00",
+ "stage": "protocol frozen before any model call",
+ "sha256": {
+  "config.json": "2e8263eccc7592789af1643332199162fcf4f2b9639d7fcf8c79e04e603a1d7b",
+  "prompts/extract_elements.txt": "53d2013fa17e4fe3d07b7453e68aff98df6615903368837a24c164c3cea92bae",
+  "prompts/judge.txt": "be470a6dd71497e9df1800c57b02313588840e992bbe30bede4d4aed2a4cd234",
+  "common.py": "32aaca67b33fffadfc166298dcc22f56d03158f5c5c66b72d2fe49eb5425a129",
+  "extract_elements.py": "ea84916429d0f3d12b62e6c04c27bab1fc707a9db0f459ea624b2b3f0798fb8c",
+  "run_judge.py": "dde8e29bc116fe1fd84fced001957277ede8114dfe4f36cde41f46947eecadbb",
+  "compute_metrics.py": "58a2327e5705dbf547ae45c422192fe0165ec57a582be88b20e498fa27e9faef",
+  "data/real.json": "3c1afacf333d62e09cb1ebb067c34c0dcd46d12b8fcc5058b172a497a77f240a",
+  "data/sim.json": "7c3acf78d7b265ef4fb191a1d1f456516424db96f2049989cafca2c354895e7f",
+  "data/draft.json": "2d927d815e524cf8e20074b5879e397492c8b0832f971af321e2781612ca8395",
+  "data/deepsyn.json": "c7d28c69946a41ae2088739f91d380b0a2f60fefa7a88ef64925d7eed421ed53"
+ }
+}

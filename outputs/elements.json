@@ -1,0 +1,1194 @@
+[
+ {
+  "no": "第一条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "原则目标",
+    "content": "促进生成式人工智能健康发展和规范应用，维护国家安全和社会公共利益，保护公民、法人和其他组织的合法权益"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "bfa3d606-70cc-4195-b304-26e23d7626f5",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 403,
+    "completion_tokens": 5268,
+    "total_tokens": 5671,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5227
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 403
+   },
+   "latency_s": 70.25,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"原则目标\",\"content\":\"促进生成式人工智能健康发展和规范应用，维护国家安全和社会公共利益，保护公民、法人和其他组织的合法权益\"}]}"
+  }
+ },
+ {
+  "no": "第二条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "定义",
+    "content": "生成式人工智能服务，是指利用生成式人工智能技术向境内公众提供生成文本、图片、音频、视频等内容的服务。"
+   },
+   {
+    "id": "E2",
+    "type": "适用范围",
+    "content": "利用生成式人工智能技术向境内公众提供生成文本、图片、音频、视频等内容的服务，适用本办法。"
+   },
+   {
+    "id": "E3",
+    "type": "适用范围",
+    "content": "利用生成式人工智能服务从事新闻出版、影视制作、文艺创作等活动，国家另有规定的，从其规定。"
+   },
+   {
+    "id": "E4",
+    "type": "适用范围",
+    "content": "行业组织、企业、教育科研机构、公共文化机构、有关专业机构等研发、应用生成式人工智能技术，未向境内公众提供服务的，不适用本办法。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "dd2bf106-2c4d-41d9-a925-59d2b76d5855",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 6455,
+    "total_tokens": 6900,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6291
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 445
+   },
+   "latency_s": 73.17,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"定义\",\"content\":\"生成式人工智能服务，是指利用生成式人工智能技术向境内公众提供生成文本、图片、音频、视频等内容的服务。\"},{\"id\":\"E2\",\"type\":\"适用范围\",\"content\":\"利用生成式人工智能技术向境内公众提供生成文本、图片、音频、视频等内容的服务，适用本办法。\"},{\"id\":\"E3\",\"type\":\"适用范围\",\"content\":\"利用生成式人工智能服务从事新闻出版、影视制作、文艺创作等活动，国家另有规定的，从其规定。\"},{\"id\":\"E4\",\"type\":\"适用范围\",\"content\":\"行业组织、企业、教育科研机构、公共文化机构、有关专业机构等研发、应用生成式人工智能技术，未向境内公众提供服务的，不适用本办法。\"}]}"
+  }
+ },
+ {
+  "no": "第三条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "原则目标",
+    "content": "国家坚持发展和安全并重、促进创新和依法治理相结合的原则。"
+   },
+   {
+    "id": "E2",
+    "type": "授权或鼓励",
+    "content": "国家采取有效措施鼓励生成式人工智能创新发展。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "国家对生成式人工智能服务实行包容审慎和分类分级监管。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "4960d0ab-e9d6-4316-99f2-a99b045fbc80",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 388,
+    "completion_tokens": 807,
+    "total_tokens": 1195,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 724
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 388
+   },
+   "latency_s": 10.48,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"原则目标\",\"content\":\"国家坚持发展和安全并重、促进创新和依法治理相结合的原则。\"},{\"id\":\"E2\",\"type\":\"授权或鼓励\",\"content\":\"国家采取有效措施鼓励生成式人工智能创新发展。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"国家对生成式人工智能服务实行包容审慎和分类分级监管。\"}]}"
+  }
+ },
+ {
+  "no": "第四条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供和使用生成式人工智能服务者应当遵守法律、行政法规，尊重社会公德和伦理道德，坚持社会主义核心价值观"
+   },
+   {
+    "id": "E2",
+    "type": "禁止",
+    "content": "上述主体不得生成法律、行政法规禁止的内容"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "上述主体应当在算法设计、训练数据选择、模型生成和优化、提供服务等过程中采取有效措施防止产生歧视"
+   },
+   {
+    "id": "E4",
+    "type": "义务",
+    "content": "上述主体应当尊重知识产权、商业道德，保守商业秘密，不得利用算法数据平台等优势实施垄断和不正当竞争行为"
+   },
+   {
+    "id": "E5",
+    "type": "义务",
+    "content": "上述主体应当尊重他人合法权益不得危害他人身心健康，不得侵害他人肖像权名誉权荣誉权隐私权和个人信息权益"
+   },
+   {
+    "id": "E6",
+    "type": "义务",
+    "content": "上述主体应当基于服务类型特点采取有效措施，提升生成式人工智能服务的透明度提高生成内容的准确性和可靠性"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "f9e53293-5867-4f0d-b382-ede4a63c295e",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 21232,
+    "total_tokens": 21805,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 21021
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 573
+   },
+   "latency_s": 238.78,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供和使用生成式人工智能服务者应当遵守法律、行政法规，尊重社会公德和伦理道德，坚持社会主义核心价值观\"},{\"id\":\"E2\",\"type\":\"禁止\",\"content\":\"上述主体不得生成法律、行政法规禁止的内容\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"上述主体应当在算法设计、训练数据选择、模型生成和优化、提供服务等过程中采取有效措施防止产生歧视\"},{\"id\":\"E4\",\"type\":\"义务\",\"content\":\"上述主体应当尊重知识产权、商业道德，保守商业秘密，不得利用算法数据平台等优势实施垄断和不正当竞争行为\"},{\"id\":\"E5\",\"type\":\"义务\",\"content\":\"上述主体应当尊重他人合法权益不得危害他人身心健康，不得侵害他人肖像权名誉权荣誉权隐私权和个人信息权益\"},{\"id\":\"E6\",\"type\":\"义务\",\"content\":\"上述主体应当基于服务类型特点采取有效措施，提升生成式人工智能服务的透明度提高生成内容的准确性和可靠性\"}]}"
+  }
+ },
+ {
+  "no": "第五条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "授权或鼓励",
+    "content": "国家鼓励生成式人工智能技术在各行业各领域创新应用，生成积极健康向上向善内容，探索优化场景，构建生态。"
+   },
+   {
+    "id": "E2",
+    "type": "授权或鼓励",
+    "content": "国家支持行业组织、企业、教育科研机构等在技术创新、数据资源建设、转化应用、风险防范方面开展协作。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "90d30cef-ead5-433d-a85f-c968a5f69e5f",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 5095,
+    "total_tokens": 5516,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5007
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 421
+   },
+   "latency_s": 61.33,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"授权或鼓励\",\"content\":\"国家鼓励生成式人工智能技术在各行业各领域创新应用，生成积极健康向上向善内容，探索优化场景，构建生态。\"},{\"id\":\"E2\",\"type\":\"授权或鼓励\",\"content\":\"国家支持行业组织、企业、教育科研机构等在技术创新、数据资源建设、转化应用、风险防范方面开展协作。\"}]}"
+  }
+ },
+ {
+  "no": "第六条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "授权或鼓励",
+    "content": "国家鼓励生成式人工智能算法、框架、芯片及配套软件平台等基础技术的自主创新。"
+   },
+   {
+    "id": "E2",
+    "type": "授权或鼓励",
+    "content": "国家鼓励平等互利开展国际交流与合作，参与生成式人工智能相关国际规则制定。"
+   },
+   {
+    "id": "E3",
+    "type": "原则目标",
+    "content": "国家推动生成式人工智能基础设施和公共训练数据资源平台建设。"
+   },
+   {
+    "id": "E4",
+    "type": "原则目标",
+    "content": "国家促进算力资源协同共享，提升算力资源利用效能。"
+   },
+   {
+    "id": "E5",
+    "type": "原则目标",
+    "content": "国家推动公共数据分类分级有序开放，扩展高质量的公共训练数据资源。"
+   },
+   {
+    "id": "E6",
+    "type": "授权或鼓励",
+    "content": "国家鼓励采用安全可信的芯片、软件、工具、算力和数据资源。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "2b23d241-9251-4ac4-b8c4-cf2486a7d4ec",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 444,
+    "completion_tokens": 3621,
+    "total_tokens": 4065,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3434
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 444
+   },
+   "latency_s": 48.45,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"授权或鼓励\",\"content\":\"国家鼓励生成式人工智能算法、框架、芯片及配套软件平台等基础技术的自主创新。\"},{\"id\":\"E2\",\"type\":\"授权或鼓励\",\"content\":\"国家鼓励平等互利开展国际交流与合作，参与生成式人工智能相关国际规则制定。\"},{\"id\":\"E3\",\"type\":\"原则目标\",\"content\":\"国家推动生成式人工智能基础设施和公共训练数据资源平台建设。\"},{\"id\":\"E4\",\"type\":\"原则目标\",\"content\":\"国家促进算力资源协同共享，提升算力资源利用效能。\"},{\"id\":\"E5\",\"type\":\"原则目标\",\"content\":\"国家推动公共数据分类分级有序开放，扩展高质量的公共训练数据资源。\"},{\"id\":\"E6\",\"type\":\"授权或鼓励\",\"content\":\"国家鼓励采用安全可信的芯片、软件、工具、算力和数据资源。\"}]}"
+  }
+ },
+ {
+  "no": "第七条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者在预训练、优化训练等训练数据处理活动中，应当使用具有合法来源的数据和基础模型。"
+   },
+   {
+    "id": "E2",
+    "type": "禁止",
+    "content": "提供者在预训练、优化训练等训练数据处理活动中，涉及知识产权的，不得侵害他人依法享有的知识产权。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "提供者在预训练、优化训练等训练数据处理活动中，涉及个人信息的，应当取得个人同意或者符合法律、行政法规规定的其他情形。"
+   },
+   {
+    "id": "E4",
+    "type": "义务",
+    "content": "提供者在预训练、优化训练等训练数据处理活动中，应当采取有效措施提高训练数据质量，增强真实性、准确性、客观性、多样性。"
+   },
+   {
+    "id": "E5",
+    "type": "义务",
+    "content": "提供者在训练数据处理活动中，应当遵守《网络安全法》《数据安全法》《个人信息保护法》等法律、行政法规的其他有关规定。"
+   },
+   {
+    "id": "E6",
+    "type": "义务",
+    "content": "提供者在训练数据处理活动中，应当遵守有关主管部门的相关监管要求。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "5a32fd4e-2f0a-4f8d-a644-3a62e8e504c2",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 7971,
+    "total_tokens": 8449,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7748
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 478
+   },
+   "latency_s": 90.84,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者在预训练、优化训练等训练数据处理活动中，应当使用具有合法来源的数据和基础模型。\"},{\"id\":\"E2\",\"type\":\"禁止\",\"content\":\"提供者在预训练、优化训练等训练数据处理活动中，涉及知识产权的，不得侵害他人依法享有的知识产权。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"提供者在预训练、优化训练等训练数据处理活动中，涉及个人信息的，应当取得个人同意或者符合法律、行政法规规定的其他情形。\"},{\"id\":\"E4\",\"type\":\"义务\",\"content\":\"提供者在预训练、优化训练等训练数据处理活动中，应当采取有效措施提高训练数据质量，增强真实性、准确性、客观性、多样性。\"},{\"id\":\"E5\",\"type\":\"义务\",\"content\":\"提供者在训练数据处理活动中，应当遵守《网络安全法》《数据安全法》《个人信息保护法》等法律、行政法规的其他有关规定。\"},{\"id\":\"E6\",\"type\":\"义务\",\"content\":\"提供者在训练数据处理活动中，应当遵守有关主管部门的相关监管要求。\"}]}"
+  }
+ },
+ {
+  "no": "第八条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者在生成式人工智能技术研发过程中进行数据标注的，应当制定符合本办法要求的清晰、具体、可操作的标注规则。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供者在生成式人工智能技术研发过程中进行数据标注的，应当开展数据标注质量评估，抽样核验标注内容的准确性。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "提供者在生成式人工智能技术研发过程中进行数据标注的，应当对标注人员进行必要培训，提升尊法守法意识。"
+   },
+   {
+    "id": "E4",
+    "type": "义务",
+    "content": "提供者在生成式人工智能技术研发过程中进行数据标注的，应当监督指导标注人员规范开展标注工作。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "bfa5102a-cbcb-4226-8dcb-7f3d970e27f3",
+   "created": 1795946830,
+   "usage": {
+    "prompt_tokens": 414,
+    "completion_tokens": 3068,
+    "total_tokens": 3482,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2911
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 414
+   },
+   "latency_s": 33.47,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者在生成式人工智能技术研发过程中进行数据标注的，应当制定符合本办法要求的清晰、具体、可操作的标注规则。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供者在生成式人工智能技术研发过程中进行数据标注的，应当开展数据标注质量评估，抽样核验标注内容的准确性。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"提供者在生成式人工智能技术研发过程中进行数据标注的，应当对标注人员进行必要培训，提升尊法守法意识。\"},{\"id\":\"E4\",\"type\":\"义务\",\"content\":\"提供者在生成式人工智能技术研发过程中进行数据标注的，应当监督指导标注人员规范开展标注工作。\"}]}"
+  }
+ },
+ {
+  "no": "第九条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者应当依法承担网络信息内容生产者责任。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供者应当履行网络信息安全义务。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "涉及个人信息的，提供者依法承担个人信息处理者责任。"
+   },
+   {
+    "id": "E4",
+    "type": "义务",
+    "content": "涉及个人信息的，提供者履行个人信息保护义务。"
+   },
+   {
+    "id": "E5",
+    "type": "义务",
+    "content": "提供者应当与注册其服务的生成式人工智能服务使用者签订服务协议，明确双方权利义务。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "48103438-14f1-4588-946f-64b9dea09e3f",
+   "created": 1795946840,
+   "usage": {
+    "prompt_tokens": 409,
+    "completion_tokens": 3439,
+    "total_tokens": 3848,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3310
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 409
+   },
+   "latency_s": 46.76,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者应当依法承担网络信息内容生产者责任。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供者应当履行网络信息安全义务。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"涉及个人信息的，提供者依法承担个人信息处理者责任。\"},{\"id\":\"E4\",\"type\":\"义务\",\"content\":\"涉及个人信息的，提供者履行个人信息保护义务。\"},{\"id\":\"E5\",\"type\":\"义务\",\"content\":\"提供者应当与注册其服务的生成式人工智能服务使用者签订服务协议，明确双方权利义务。\"}]}"
+  }
+ },
+ {
+  "no": "第十条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者应当明确并公开其服务的适用人群、场合、用途。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供者应当指导使用者科学理性认识和依法使用生成式人工智能技术。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "提供者应当采取有效措施防范未成年人用户过度依赖或者沉迷生成式人工智能服务。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "ce00355e-4ae1-4d3f-8832-29b18b568751",
+   "created": 1795946864,
+   "usage": {
+    "prompt_tokens": 393,
+    "completion_tokens": 503,
+    "total_tokens": 896,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 414
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 137
+   },
+   "latency_s": 7.11,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者应当明确并公开其服务的适用人群、场合、用途。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供者应当指导使用者科学理性认识和依法使用生成式人工智能技术。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"提供者应当采取有效措施防范未成年人用户过度依赖或者沉迷生成式人工智能服务。\"}]}"
+  }
+ },
+ {
+  "no": "第十一条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者应当对使用者的输入信息和使用记录依法履行保护义务。"
+   },
+   {
+    "id": "E2",
+    "type": "禁止",
+    "content": "提供者不得收集非必要个人信息。"
+   },
+   {
+    "id": "E3",
+    "type": "禁止",
+    "content": "提供者不得非法留存能够识别使用者身份的输入信息和使用记录。"
+   },
+   {
+    "id": "E4",
+    "type": "禁止",
+    "content": "提供者不得非法向他人提供使用者的输入信息和使用记录。"
+   },
+   {
+    "id": "E5",
+    "type": "义务",
+    "content": "提供者应当依法及时受理和处理个人关于查阅、复制、更正、补充、删除其个人信息等的请求。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "4119bd49-06fe-4724-a854-46e1b5d22597",
+   "created": 1795946871,
+   "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 1392,
+    "total_tokens": 1811,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1252
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 163
+   },
+   "latency_s": 16.28,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者应当对使用者的输入信息和使用记录依法履行保护义务。\"},{\"id\":\"E2\",\"type\":\"禁止\",\"content\":\"提供者不得收集非必要个人信息。\"},{\"id\":\"E3\",\"type\":\"禁止\",\"content\":\"提供者不得非法留存能够识别使用者身份的输入信息和使用记录。\"},{\"id\":\"E4\",\"type\":\"禁止\",\"content\":\"提供者不得非法向他人提供使用者的输入信息和使用记录。\"},{\"id\":\"E5\",\"type\":\"义务\",\"content\":\"提供者应当依法及时受理和处理个人关于查阅、复制、更正、补充、删除其个人信息等的请求。\"}]}"
+  }
+ },
+ {
+  "no": "第十二条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者应当按照《互联网信息服务深度合成管理规定》对图片、视频等生成内容进行标识。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "ab51413c-617a-4fc3-acc6-3c4353fcf3bf",
+   "created": 1795946879,
+   "usage": {
+    "prompt_tokens": 372,
+    "completion_tokens": 460,
+    "total_tokens": 832,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 422
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 116
+   },
+   "latency_s": 6.19,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者应当按照《互联网信息服务深度合成管理规定》对图片、视频等生成内容进行标识。\"}]}"
+  }
+ },
+ {
+  "no": "第十三条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者在其服务过程中应当提供安全、稳定、持续的服务。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供者在其服务过程中应当保障用户正常使用。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "2f3a077f-d513-47e5-8cfb-89e1c46a6f24",
+   "created": 1795946885,
+   "usage": {
+    "prompt_tokens": 372,
+    "completion_tokens": 2602,
+    "total_tokens": 2974,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2547
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 116
+   },
+   "latency_s": 36.27,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者在其服务过程中应当提供安全、稳定、持续的服务。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供者在其服务过程中应当保障用户正常使用。\"}]}"
+  }
+ },
+ {
+  "no": "第十四条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者发现违法内容的，应当及时采取停止生成、停止传输、消除等处置措施。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供者发现违法内容的，应当采取模型优化训练等措施进行整改。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "提供者发现违法内容的，应当向有关主管部门报告。"
+   },
+   {
+    "id": "E4",
+    "type": "义务",
+    "content": "提供者发现使用者利用生成式人工智能服务从事违法活动的，应当依法依约采取警示、限制功能、暂停或终止服务等措施。"
+   },
+   {
+    "id": "E5",
+    "type": "义务",
+    "content": "提供者发现使用者利用生成式人工智能服务从事违法活动的，应当保存有关记录。"
+   },
+   {
+    "id": "E6",
+    "type": "义务",
+    "content": "提供者发现使用者利用生成式人工智能服务从事违法活动的，应当向有关主管部门报告。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "d42b5066-cdc4-42f1-8aae-860cd84c5149",
+   "created": 1795946887,
+   "usage": {
+    "prompt_tokens": 426,
+    "completion_tokens": 10456,
+    "total_tokens": 10882,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10265
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 170
+   },
+   "latency_s": 113.12,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者发现违法内容的，应当及时采取停止生成、停止传输、消除等处置措施。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供者发现违法内容的，应当采取模型优化训练等措施进行整改。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"提供者发现违法内容的，应当向有关主管部门报告。\"},{\"id\":\"E4\",\"type\":\"义务\",\"content\":\"提供者发现使用者利用生成式人工智能服务从事违法活动的，应当依法依约采取警示、限制功能、暂停或终止服务等措施。\"},{\"id\":\"E5\",\"type\":\"义务\",\"content\":\"提供者发现使用者利用生成式人工智能服务从事违法活动的，应当保存有关记录。\"},{\"id\":\"E6\",\"type\":\"义务\",\"content\":\"提供者发现使用者利用生成式人工智能服务从事违法活动的，应当向有关主管部门报告。\"}]}"
+  }
+ },
+ {
+  "no": "第十五条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供者应当建立健全投诉、举报机制。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供者应当设置便捷的投诉、举报入口。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "提供者应当公布处理流程和反馈时限。"
+   },
+   {
+    "id": "E4",
+    "type": "义务",
+    "content": "提供者应当及时受理、处理公众投诉举报并反馈处理结果。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "6392da4e-0839-402e-88fb-52026b46e04f",
+   "created": 1795946887,
+   "usage": {
+    "prompt_tokens": 388,
+    "completion_tokens": 862,
+    "total_tokens": 1250,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 763
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 132
+   },
+   "latency_s": 10.61,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供者应当建立健全投诉、举报机制。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供者应当设置便捷的投诉、举报入口。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"提供者应当公布处理流程和反馈时限。\"},{\"id\":\"E4\",\"type\":\"义务\",\"content\":\"提供者应当及时受理、处理公众投诉举报并反馈处理结果。\"}]}"
+  }
+ },
+ {
+  "no": "第十六条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "网信、发展改革、教育、科技、工业和信息化、公安、广播电视、新闻出版等部门依据各自职责依法加强生成式人工智能服务管理。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "国家有关主管部门应针对生成式人工智能技术特点及行业领域服务应用，完善与创新发展相适应的科学监管方式。"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "国家有关主管部门应针对生成式人工智能技术特点及行业领域服务应用，制定分类分级监管规则或者指引。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "7fe8b6cd-4317-4f31-8946-6a4a2ec166e3",
+   "created": 1795946891,
+   "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 6937,
+    "total_tokens": 7356,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6816
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 163
+   },
+   "latency_s": 79.85,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"网信、发展改革、教育、科技、工业和信息化、公安、广播电视、新闻出版等部门依据各自职责依法加强生成式人工智能服务管理。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"国家有关主管部门应针对生成式人工智能技术特点及行业领域服务应用，完善与创新发展相适应的科学监管方式。\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"国家有关主管部门应针对生成式人工智能技术特点及行业领域服务应用，制定分类分级监管规则或者指引。\"}]}"
+  }
+ },
+ {
+  "no": "第十七条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供具有舆论属性或社会动员能力的生成式人工智能服务者，应当按国家有关规定开展安全评估。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供具有舆论属性或社会动员能力的生成式人工智能服务者，应当履行算法备案和变更、注销备案手续。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "956778e5-4f33-4f47-b643-319e5e7bc131",
+   "created": 1795946898,
+   "usage": {
+    "prompt_tokens": 391,
+    "completion_tokens": 4075,
+    "total_tokens": 4466,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3998
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 135
+   },
+   "latency_s": 50.18,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供具有舆论属性或社会动员能力的生成式人工智能服务者，应当按国家有关规定开展安全评估。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供具有舆论属性或社会动员能力的生成式人工智能服务者，应当履行算法备案和变更、注销备案手续。\"}]}"
+  }
+ },
+ {
+  "no": "第十八条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "授权或鼓励",
+    "content": "使用者发现生成式人工智能服务不符合法律、行政法规和本办法规定的，有权向有关主管部门投诉、举报。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "67c15b3d-7c30-48de-940e-0574b7b26bfc",
+   "created": 1795946900,
+   "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 106,
+    "total_tokens": 480,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 64
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 118
+   },
+   "latency_s": 1.71,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"授权或鼓励\",\"content\":\"使用者发现生成式人工智能服务不符合法律、行政法规和本办法规定的，有权向有关主管部门投诉、举报。\"}]}"
+  }
+ },
+ {
+  "no": "第十九条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "授权或鼓励",
+    "content": "有关主管部门依据职责对生成式人工智能服务开展监督检查"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "提供者依法配合监督检查，按要求说明训练数据来源、规模、类型、标注规则、算法机制机理等，并提供技术、数据等支持协助"
+   },
+   {
+    "id": "E3",
+    "type": "义务",
+    "content": "参与安全评估和监督检查的相关机构和人员对其履职中知悉的国家秘密、商业秘密、个人隐私和个人信息应当依法保密"
+   },
+   {
+    "id": "E4",
+    "type": "禁止",
+    "content": "安全评估和监督检查的相关机构和人员不得泄露或者非法向他人提供知悉的国家秘密、商业秘密、个人隐私和个人信息"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "6842a982-18c1-4237-b54e-240bf466aed9",
+   "created": 1795946902,
+   "usage": {
+    "prompt_tokens": 440,
+    "completion_tokens": 5187,
+    "total_tokens": 5627,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5035
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 184
+   },
+   "latency_s": 52.88,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"授权或鼓励\",\"content\":\"有关主管部门依据职责对生成式人工智能服务开展监督检查\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"提供者依法配合监督检查，按要求说明训练数据来源、规模、类型、标注规则、算法机制机理等，并提供技术、数据等支持协助\"},{\"id\":\"E3\",\"type\":\"义务\",\"content\":\"参与安全评估和监督检查的相关机构和人员对其履职中知悉的国家秘密、商业秘密、个人隐私和个人信息应当依法保密\"},{\"id\":\"E4\",\"type\":\"禁止\",\"content\":\"安全评估和监督检查的相关机构和人员不得泄露或者非法向他人提供知悉的国家秘密、商业秘密、个人隐私和个人信息\"}]}"
+  }
+ },
+ {
+  "no": "第二十条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "国家网信部门对境外向境内提供生成式人工智能服务不符合规定的，应当通知有关机构采取技术和其他必要措施处置。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "47e06909-f3e4-4a3e-aa5f-e9b78a026823",
+   "created": 1795946903,
+   "usage": {
+    "prompt_tokens": 388,
+    "completion_tokens": 7253,
+    "total_tokens": 7641,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7208
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 132
+   },
+   "latency_s": 79.88,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"国家网信部门对境外向境内提供生成式人工智能服务不符合规定的，应当通知有关机构采取技术和其他必要措施处置。\"}]}"
+  }
+ },
+ {
+  "no": "第二十一条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "责任后果",
+    "content": "提供者违反本办法规定的，由有关主管部门依照法律、行政法规的规定予以处罚。"
+   },
+   {
+    "id": "E2",
+    "type": "责任后果",
+    "content": "提供者违反本办法且法律、行政法规没有规定的，由有关主管部门警告、通报批评，责令限期改正。"
+   },
+   {
+    "id": "E3",
+    "type": "责任后果",
+    "content": "提供者拒不改正或者情节严重的，责令暂停提供相关服务。"
+   },
+   {
+    "id": "E4",
+    "type": "责任后果",
+    "content": "提供者构成违反治安管理行为的，依法给予治安管理处罚。"
+   },
+   {
+    "id": "E5",
+    "type": "责任后果",
+    "content": "提供者构成犯罪的，依法追究刑事责任。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "6da6f6c5-a97c-4aa8-9b3a-5349239d1187",
+   "created": 1795946921,
+   "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 4047,
+    "total_tokens": 4486,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3902
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 183
+   },
+   "latency_s": 44.93,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"责任后果\",\"content\":\"提供者违反本办法规定的，由有关主管部门依照法律、行政法规的规定予以处罚。\"},{\"id\":\"E2\",\"type\":\"责任后果\",\"content\":\"提供者违反本办法且法律、行政法规没有规定的，由有关主管部门警告、通报批评，责令限期改正。\"},{\"id\":\"E3\",\"type\":\"责任后果\",\"content\":\"提供者拒不改正或者情节严重的，责令暂停提供相关服务。\"},{\"id\":\"E4\",\"type\":\"责任后果\",\"content\":\"提供者构成违反治安管理行为的，依法给予治安管理处罚。\"},{\"id\":\"E5\",\"type\":\"责任后果\",\"content\":\"提供者构成犯罪的，依法追究刑事责任。\"}]}"
+  }
+ },
+ {
+  "no": "第二十二条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "定义",
+    "content": "生成式人工智能技术，是指具有文本、图片、音频、视频等内容生成能力的模型及相关技术。"
+   },
+   {
+    "id": "E2",
+    "type": "定义",
+    "content": "生成式人工智能服务提供者，指利用生成式人工智能技术提供生成式人工智能服务（含可编程接口等）的组织、个人。"
+   },
+   {
+    "id": "E3",
+    "type": "定义",
+    "content": "生成式人工智能服务使用者，是指使用生成式人工智能服务生成内容的组织、个人。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "07df7cf3-04e2-4beb-a310-90703d48c536",
+   "created": 1795946921,
+   "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 9795,
+    "total_tokens": 10237,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9685
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 186
+   },
+   "latency_s": 96.63,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"定义\",\"content\":\"生成式人工智能技术，是指具有文本、图片、音频、视频等内容生成能力的模型及相关技术。\"},{\"id\":\"E2\",\"type\":\"定义\",\"content\":\"生成式人工智能服务提供者，指利用生成式人工智能技术提供生成式人工智能服务（含可编程接口等）的组织、个人。\"},{\"id\":\"E3\",\"type\":\"定义\",\"content\":\"生成式人工智能服务使用者，是指使用生成式人工智能服务生成内容的组织、个人。\"}]}"
+  }
+ },
+ {
+  "no": "第二十三条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "义务",
+    "content": "提供生成式人工智能服务，法律、行政法规规定应取得相关行政许可的，提供者应当依法取得许可。"
+   },
+   {
+    "id": "E2",
+    "type": "义务",
+    "content": "外商投资生成式人工智能服务，应当符合外商投资相关法律、行政法规的规定。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "7e02e231-5519-401d-b084-77d4fdc13e6e",
+   "created": 1795946948,
+   "usage": {
+    "prompt_tokens": 389,
+    "completion_tokens": 994,
+    "total_tokens": 1383,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 926
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 133
+   },
+   "latency_s": 12.59,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"义务\",\"content\":\"提供生成式人工智能服务，法律、行政法规规定应取得相关行政许可的，提供者应当依法取得许可。\"},{\"id\":\"E2\",\"type\":\"义务\",\"content\":\"外商投资生成式人工智能服务，应当符合外商投资相关法律、行政法规的规定。\"}]}"
+  }
+ },
+ {
+  "no": "第二十四条",
+  "elements": [
+   {
+    "id": "E1",
+    "type": "时间效力",
+    "content": "本办法自2023年8月15日起施行。"
+   }
+  ],
+  "call": {
+   "request": {
+    "model": "deepseek-v4-pro",
+    "response_format": {
+     "type": "json_object"
+    },
+    "temperature": 0
+   },
+   "response_model": "deepseek-v4-pro",
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+   "response_id": "2c3eb381-69b4-4a7d-9510-e51cb94a9d1e",
+   "created": 1795946955,
+   "usage": {
+    "prompt_tokens": 363,
+    "completion_tokens": 193,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 163
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 107
+   },
+   "latency_s": 3.42,
+   "content": "{\"elements\":[{\"id\":\"E1\",\"type\":\"时间效力\",\"content\":\"本办法自2023年8月15日起施行。\"}]}"
+  }
+ }
+]

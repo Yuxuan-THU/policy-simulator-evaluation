@@ -1,0 +1,1443 @@
+{
+ "sim": {
+  "n_reference": 24,
+  "n_compare": 25,
+  "indices": {
+   "semantic": 0.7964733168166852,
+   "coverage": 0.7083333333333334,
+   "structure": 0.8554675557480336,
+   "lexical": 0.19157223796033995
+  },
+  "composite": 0.637961610964598,
+  "semantic_detail": {
+   "precision": 0.7909851256856132,
+   "recall": 0.8020381988693028
+  },
+  "structure_detail": {
+   "tau_b": 0.710935111496067,
+   "matched_articles": 23
+  },
+  "mean_article_score": 64.86458333333333,
+  "mean_article_score_by_judge": {
+   "J1": 62.11111111111111,
+   "J2": 67.61805555555556
+  },
+  "element_coverage_rate": 0.6088541666666667,
+  "bands": {
+   "一致": 7,
+   "部分一致": 12,
+   "差异较大": 5
+  },
+  "inter_judge": {
+   "pearson_r": 0.9104006474961233,
+   "icc_a1": 0.8831157693939793,
+   "mean_abs_diff": 8.562499999999998,
+   "band_agreement": 0.75
+  },
+  "mean_within_article_sd": 7.272422715595133,
+  "articles": [
+   {
+    "ref_no": "第一条",
+    "score": 100.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 100.0,
+     "J2": 100.0
+    },
+    "coverage": 1.0,
+    "direction": 4.0,
+    "instrument": 4.0,
+    "primary_match": "第一条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第二条",
+    "score": 69.16666666666667,
+    "sd": 6.6458006791256325,
+    "by_judge": {
+     "J1": 68.33333333333333,
+     "J2": 70.0
+    },
+    "coverage": 0.6666666666666666,
+    "direction": 2.8333333333333335,
+    "instrument": 3.0,
+    "primary_match": "第二条",
+    "primary_match_votes": 4,
+    "other_matches": [
+     "第三条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第三条",
+    "score": 91.66666666666667,
+    "sd": 7.5277265270908105,
+    "by_judge": {
+     "J1": 98.33333333333333,
+     "J2": 85.0
+    },
+    "coverage": 0.9166666666666666,
+    "direction": 4.0,
+    "instrument": 3.3333333333333335,
+    "primary_match": "第四条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第五条",
+     "第一条"
+    ],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第四条",
+    "score": 56.666666666666664,
+    "sd": 4.082482904638632,
+    "by_judge": {
+     "J1": 53.333333333333336,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.5,
+    "direction": 2.8333333333333335,
+    "instrument": 2.5,
+    "primary_match": "第十二条",
+    "primary_match_votes": 4,
+    "other_matches": [
+     "第七条",
+     "第九条",
+     "第十六条",
+     "第四条",
+     "第十三条",
+     "第一条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第五条",
+    "score": 69.16666666666667,
+    "sd": 10.206207261596571,
+    "by_judge": {
+     "J1": 60.00000000000001,
+     "J2": 78.33333333333333
+    },
+    "coverage": 0.625,
+    "direction": 3.3333333333333335,
+    "instrument": 3.0,
+    "primary_match": "第五条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第六条",
+     "第八条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第六条",
+    "score": 63.333333333333336,
+    "sd": 8.164965809277259,
+    "by_judge": {
+     "J1": 56.666666666666664,
+     "J2": 70.0
+    },
+    "coverage": 0.5416666666666666,
+    "direction": 3.0,
+    "instrument": 3.1666666666666665,
+    "primary_match": "第五条",
+    "primary_match_votes": 3,
+    "other_matches": [
+     "第六条",
+     "第八条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第七条",
+    "score": 85.83333333333333,
+    "sd": 10.206207261596576,
+    "by_judge": {
+     "J1": 76.66666666666667,
+     "J2": 95.0
+    },
+    "coverage": 0.8055555555555555,
+    "direction": 3.6666666666666665,
+    "instrument": 3.8333333333333335,
+    "primary_match": "第七条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第八条",
+     "第九条",
+     "第一条",
+     "第二十二条"
+    ],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第八条",
+    "score": 65.83333333333334,
+    "sd": 9.574271077563381,
+    "by_judge": {
+     "J1": 71.66666666666667,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.5833333333333334,
+    "direction": 3.0,
+    "instrument": 3.1666666666666665,
+    "primary_match": "第九条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第七条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第九条",
+    "score": 63.333333333333336,
+    "sd": 10.481730137084565,
+    "by_judge": {
+     "J1": 58.666666666666664,
+     "J2": 68.0
+    },
+    "coverage": 0.5833333333333334,
+    "direction": 2.8333333333333335,
+    "instrument": 2.8333333333333335,
+    "primary_match": "第十二条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十五条",
+     "第七条",
+     "第九条",
+     "第十三条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十条",
+    "score": 50.0,
+    "sd": 10.954451150103326,
+    "by_judge": {
+     "J1": 40.0,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.4166666666666667,
+    "direction": 2.5,
+    "instrument": 2.5,
+    "primary_match": "第十三条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十一条",
+    "score": 36.0,
+    "sd": 3.0983866769659336,
+    "by_judge": {
+     "J1": 34.0,
+     "J2": 38.0
+    },
+    "coverage": 0.26666666666666666,
+    "direction": 2.0,
+    "instrument": 2.0,
+    "primary_match": "第十二条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十六条",
+     "第十三条",
+     "第七条",
+     "第九条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十二条",
+    "score": 60.00000000000001,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 60.00000000000001,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.5,
+    "direction": 3.0,
+    "instrument": 3.0,
+    "primary_match": "第十条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第三条",
+     "第二十二条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十三条",
+    "score": 80.0,
+    "sd": 10.0,
+    "by_judge": {
+     "J1": 85.0,
+     "J2": 75.0
+    },
+    "coverage": 0.7916666666666666,
+    "direction": 3.1666666666666665,
+    "instrument": 3.3333333333333335,
+    "primary_match": "第十五条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十四条",
+    "score": 77.5,
+    "sd": 4.183300132670378,
+    "by_judge": {
+     "J1": 78.33333333333333,
+     "J2": 76.66666666666667
+    },
+    "coverage": 0.7916666666666669,
+    "direction": 3.0,
+    "instrument": 3.0,
+    "primary_match": "第十二条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十一条",
+     "第二十二条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十五条",
+    "score": 94.58333333333333,
+    "sd": 6.208193510729725,
+    "by_judge": {
+     "J1": 89.16666666666667,
+     "J2": 100.0
+    },
+    "coverage": 0.9375,
+    "direction": 3.6666666666666665,
+    "instrument": 4.0,
+    "primary_match": "第十六条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十二条"
+    ],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十六条",
+    "score": 80.83333333333333,
+    "sd": 5.84522597225006,
+    "by_judge": {
+     "J1": 76.66666666666667,
+     "J2": 85.0
+    },
+    "coverage": 0.8055555555555555,
+    "direction": 3.5,
+    "instrument": 3.0,
+    "primary_match": "第十九条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第四条",
+     "第二十条",
+     "第二十一条",
+     "第十八条"
+    ],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十七条",
+    "score": 100.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 100.0,
+     "J2": 100.0
+    },
+    "coverage": 1.0,
+    "direction": 4.0,
+    "instrument": 4.0,
+    "primary_match": "第十七条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第三条",
+     "第十八条",
+     "第二十四条"
+    ],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十八条",
+    "score": 41.666666666666664,
+    "sd": 20.412414523193153,
+    "by_judge": {
+     "J1": 33.333333333333336,
+     "J2": 50.0
+    },
+    "coverage": 0.4166666666666667,
+    "direction": 1.6666666666666667,
+    "instrument": 1.6666666666666667,
+    "primary_match": "第十六条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十二条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十九条",
+    "score": 43.33333333333332,
+    "sd": 2.041241452319318,
+    "by_judge": {
+     "J1": 42.49999999999999,
+     "J2": 44.166666666666664
+    },
+    "coverage": 0.375,
+    "direction": 2.0,
+    "instrument": 2.1666666666666665,
+    "primary_match": "第二十一条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十九条",
+     "第二十二条",
+     "第二十条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十条",
+    "score": 35.833333333333336,
+    "sd": 17.72474729486056,
+    "by_judge": {
+     "J1": 26.666666666666668,
+     "J2": 45.0
+    },
+    "coverage": 0.4166666666666667,
+    "direction": 1.3333333333333333,
+    "instrument": 0.8333333333333334,
+    "primary_match": "第二十三条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十一条",
+    "score": 65.33333333333333,
+    "sd": 2.1602468994692865,
+    "by_judge": {
+     "J1": 64.66666666666667,
+     "J2": 66.0
+    },
+    "coverage": 0.6166666666666667,
+    "direction": 3.0,
+    "instrument": 2.6666666666666665,
+    "primary_match": "第二十二条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十一条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第二十二条",
+    "score": 53.333333333333336,
+    "sd": 12.110601416389967,
+    "by_judge": {
+     "J1": 43.333333333333336,
+     "J2": 63.333333333333336
+    },
+    "coverage": 0.47222222222222215,
+    "direction": 2.5,
+    "instrument": 2.5,
+    "primary_match": "第三条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第二十三条",
+    "score": 8.333333333333334,
+    "sd": 12.909944487358056,
+    "by_judge": {
+     "J1": 8.333333333333334,
+     "J2": 8.333333333333334
+    },
+    "coverage": 0.08333333333333333,
+    "direction": 0.3333333333333333,
+    "instrument": 0.3333333333333333,
+    "primary_match": null,
+    "primary_match_votes": 4,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十四条",
+    "score": 65.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 65.0,
+     "J2": 65.0
+    },
+    "coverage": 0.5,
+    "direction": 3.0,
+    "instrument": 4.0,
+    "primary_match": "第二十五条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   }
+  ]
+ },
+ "draft": {
+  "n_reference": 24,
+  "n_compare": 21,
+  "indices": {
+   "semantic": 0.8619597944966139,
+   "coverage": 0.5833333333333334,
+   "structure": 0.8253399189993768,
+   "lexical": 0.34002229654403565
+  },
+  "composite": 0.65266383584334,
+  "semantic_detail": {
+   "precision": 0.8685143066755436,
+   "recall": 0.8555034726062146
+  },
+  "structure_detail": {
+   "tau_b": 0.6506798379987535,
+   "matched_articles": 22
+  },
+  "mean_article_score": 57.822916666666664,
+  "mean_article_score_by_judge": {
+   "J1": 56.75,
+   "J2": 58.895833333333336
+  },
+  "element_coverage_rate": 0.5140625,
+  "bands": {
+   "部分一致": 9,
+   "差异较大": 10,
+   "一致": 5
+  },
+  "inter_judge": {
+   "pearson_r": 0.8872073344074078,
+   "icc_a1": 0.8746091756826183,
+   "mean_abs_diff": 10.0625,
+   "band_agreement": 0.7916666666666666
+  },
+  "mean_within_article_sd": 8.057814588007856,
+  "articles": [
+   {
+    "ref_no": "第一条",
+    "score": 71.66666666666667,
+    "sd": 14.375905768565216,
+    "by_judge": {
+     "J1": 78.33333333333333,
+     "J2": 65.0
+    },
+    "coverage": 0.5833333333333334,
+    "direction": 3.5,
+    "instrument": 3.8333333333333335,
+    "primary_match": "第一条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第四条",
+     "第五条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第二条",
+    "score": 49.166666666666664,
+    "sd": 16.782927833565477,
+    "by_judge": {
+     "J1": 63.333333333333336,
+     "J2": 35.0
+    },
+    "coverage": 0.375,
+    "direction": 2.5,
+    "instrument": 2.8333333333333335,
+    "primary_match": "第二条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第五条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第三条",
+    "score": 47.5,
+    "sd": 13.693063937629153,
+    "by_judge": {
+     "J1": 56.666666666666664,
+     "J2": 38.333333333333336
+    },
+    "coverage": 0.4444444444444444,
+    "direction": 2.3333333333333335,
+    "instrument": 1.8333333333333333,
+    "primary_match": "第一条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第三条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第四条",
+    "score": 66.66666666666667,
+    "sd": 4.08248290463863,
+    "by_judge": {
+     "J1": 63.333333333333336,
+     "J2": 70.0
+    },
+    "coverage": 0.625,
+    "direction": 3.0,
+    "instrument": 2.8333333333333335,
+    "primary_match": "第四条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十七条",
+     "第十三条",
+     "第十二条",
+     "第十八条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第五条",
+    "score": 28.333333333333332,
+    "sd": 15.055453054181623,
+    "by_judge": {
+     "J1": 26.666666666666668,
+     "J2": 30.0
+    },
+    "coverage": 0.20833333333333334,
+    "direction": 1.8333333333333333,
+    "instrument": 1.3333333333333333,
+    "primary_match": "第三条",
+    "primary_match_votes": 5,
+    "other_matches": [
+     "第四条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第六条",
+    "score": 40.0,
+    "sd": 4.472135954999582,
+    "by_judge": {
+     "J1": 36.666666666666664,
+     "J2": 43.333333333333336
+    },
+    "coverage": 0.2638888888888889,
+    "direction": 2.5,
+    "instrument": 2.3333333333333335,
+    "primary_match": "第三条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第七条",
+    "score": 89.16666666666667,
+    "sd": 7.359800721939872,
+    "by_judge": {
+     "J1": 83.33333333333333,
+     "J2": 95.0
+    },
+    "coverage": 0.875,
+    "direction": 3.5,
+    "instrument": 3.8333333333333335,
+    "primary_match": "第七条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第四条",
+     "第一条",
+     "第十七条",
+     "第二十条"
+    ],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第八条",
+    "score": 60.0,
+    "sd": 5.477225575051657,
+    "by_judge": {
+     "J1": 55.00000000000001,
+     "J2": 65.0
+    },
+    "coverage": 0.5,
+    "direction": 3.0,
+    "instrument": 3.0,
+    "primary_match": "第八条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第九条",
+    "score": 69.5,
+    "sd": 2.738612787525838,
+    "by_judge": {
+     "J1": 67.0,
+     "J2": 72.00000000000001
+    },
+    "coverage": 0.7000000000000001,
+    "direction": 3.0,
+    "instrument": 2.5,
+    "primary_match": "第五条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十一条",
+     "第四条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十条",
+    "score": 74.16666666666667,
+    "sd": 7.359800721939877,
+    "by_judge": {
+     "J1": 78.33333333333333,
+     "J2": 70.0
+    },
+    "coverage": 0.6944444444444445,
+    "direction": 3.0,
+    "instrument": 3.5,
+    "primary_match": "第十条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十八条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十一条",
+    "score": 61.16666666666668,
+    "sd": 5.671566509057855,
+    "by_judge": {
+     "J1": 58.33333333333334,
+     "J2": 64.00000000000001
+    },
+    "coverage": 0.5333333333333333,
+    "direction": 3.0,
+    "instrument": 2.8333333333333335,
+    "primary_match": "第十一条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十三条",
+     "第五条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十二条",
+    "score": 100.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 100.0,
+     "J2": 100.0
+    },
+    "coverage": 1.0,
+    "direction": 4.0,
+    "instrument": 4.0,
+    "primary_match": "第十六条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十三条",
+    "score": 100.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 100.0,
+     "J2": 100.0
+    },
+    "coverage": 1.0,
+    "direction": 4.0,
+    "instrument": 4.0,
+    "primary_match": "第十四条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十四条",
+    "score": 44.166666666666664,
+    "sd": 7.359800721939872,
+    "by_judge": {
+     "J1": 38.333333333333336,
+     "J2": 50.0
+    },
+    "coverage": 0.34722222222222227,
+    "direction": 2.6666666666666665,
+    "instrument": 2.0,
+    "primary_match": "第十五条",
+    "primary_match_votes": 4,
+    "other_matches": [
+     "第十九条",
+     "第十三条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十五条",
+    "score": 40.416666666666664,
+    "sd": 6.406377031260857,
+    "by_judge": {
+     "J1": 40.0,
+     "J2": 40.833333333333336
+    },
+    "coverage": 0.2708333333333333,
+    "direction": 2.6666666666666665,
+    "instrument": 2.1666666666666665,
+    "primary_match": "第十三条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十五条",
+     "第十八条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十六条",
+    "score": 30.000000000000004,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 30.000000000000004,
+     "J2": 30.000000000000004
+    },
+    "coverage": 0.16666666666666666,
+    "direction": 2.0,
+    "instrument": 2.0,
+    "primary_match": "第二十条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十七条",
+     "第十八条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十七条",
+    "score": 80.0,
+    "sd": 21.90890230020664,
+    "by_judge": {
+     "J1": 60.00000000000001,
+     "J2": 100.0
+    },
+    "coverage": 0.75,
+    "direction": 3.5,
+    "instrument": 3.5,
+    "primary_match": "第六条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十八条",
+    "score": 58.33333333333334,
+    "sd": 2.581988897471611,
+    "by_judge": {
+     "J1": 56.66666666666668,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.5,
+    "direction": 3.0,
+    "instrument": 2.6666666666666665,
+    "primary_match": "第十八条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十九条",
+    "score": 32.5,
+    "sd": 3.8729833462074152,
+    "by_judge": {
+     "J1": 30.0,
+     "J2": 35.0
+    },
+    "coverage": 0.20833333333333334,
+    "direction": 2.0,
+    "instrument": 2.0,
+    "primary_match": "第十七条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十条",
+     "第十八条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十条",
+    "score": 7.5,
+    "sd": 18.371173070873837,
+    "by_judge": {
+     "J1": 15.0,
+     "J2": 0.0
+    },
+    "coverage": 0.08333333333333333,
+    "direction": 0.3333333333333333,
+    "instrument": 0.16666666666666666,
+    "primary_match": null,
+    "primary_match_votes": 5,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十一条",
+    "score": 95.0,
+    "sd": 5.477225575051661,
+    "by_judge": {
+     "J1": 90.0,
+     "J2": 100.0
+    },
+    "coverage": 1.0,
+    "direction": 3.5,
+    "instrument": 3.5,
+    "primary_match": "第二十条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第二十二条",
+    "score": 70.83333333333333,
+    "sd": 10.206207261596576,
+    "by_judge": {
+     "J1": 61.666666666666664,
+     "J2": 80.0
+    },
+    "coverage": 0.6666666666666666,
+    "direction": 3.0,
+    "instrument": 3.1666666666666665,
+    "primary_match": "第二条",
+    "primary_match_votes": 4,
+    "other_matches": [
+     "第五条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第二十三条",
+    "score": 5.833333333333333,
+    "sd": 14.288690166235206,
+    "by_judge": {
+     "J1": 11.666666666666666,
+     "J2": 0.0
+    },
+    "coverage": 0.041666666666666664,
+    "direction": 0.3333333333333333,
+    "instrument": 0.3333333333333333,
+    "primary_match": null,
+    "primary_match_votes": 5,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十四条",
+    "score": 65.83333333333333,
+    "sd": 5.845225972250058,
+    "by_judge": {
+     "J1": 61.666666666666664,
+     "J2": 70.0
+    },
+    "coverage": 0.5,
+    "direction": 3.5,
+    "instrument": 3.6666666666666665,
+    "primary_match": "第二十一条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   }
+  ]
+ },
+ "deepsyn": {
+  "n_reference": 24,
+  "n_compare": 25,
+  "indices": {
+   "semantic": 0.7173484458839299,
+   "coverage": 0.4166666666666667,
+   "structure": 0.8387880280281796,
+   "lexical": 0.2242731887401938
+  },
+  "composite": 0.5492690823297425,
+  "semantic_detail": {
+   "precision": 0.7589109028012525,
+   "recall": 0.6801020297293169
+  },
+  "structure_detail": {
+   "tau_b": 0.6775760560563594,
+   "matched_articles": 20
+  },
+  "mean_article_score": 44.96180555555555,
+  "mean_article_score_by_judge": {
+   "J1": 43.82638888888889,
+   "J2": 46.09722222222223
+  },
+  "element_coverage_rate": 0.39751157407407406,
+  "bands": {
+   "部分一致": 9,
+   "差异较大": 13,
+   "一致": 2
+  },
+  "inter_judge": {
+   "pearson_r": 0.8424448393822228,
+   "icc_a1": 0.8454665484765351,
+   "mean_abs_diff": 10.4375,
+   "band_agreement": 0.75
+  },
+  "mean_within_article_sd": 7.866820389798671,
+  "articles": [
+   {
+    "ref_no": "第一条",
+    "score": 65.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 65.0,
+     "J2": 65.0
+    },
+    "coverage": 0.5,
+    "direction": 3.0,
+    "instrument": 4.0,
+    "primary_match": "第一条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第二条",
+    "score": 53.333333333333336,
+    "sd": 20.227868564598367,
+    "by_judge": {
+     "J1": 71.66666666666667,
+     "J2": 35.0
+    },
+    "coverage": 0.4583333333333333,
+    "direction": 2.5,
+    "instrument": 2.6666666666666665,
+    "primary_match": "第二条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十三条",
+     "第二十四条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第三条",
+    "score": 26.666666666666668,
+    "sd": 13.291601358251258,
+    "by_judge": {
+     "J1": 20.000000000000004,
+     "J2": 33.333333333333336
+    },
+    "coverage": 0.2222222222222222,
+    "direction": 1.5,
+    "instrument": 1.1666666666666667,
+    "primary_match": "第四条",
+    "primary_match_votes": 3,
+    "other_matches": [
+     "第五条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第四条",
+    "score": 55.833333333333336,
+    "sd": 4.915960401250874,
+    "by_judge": {
+     "J1": 53.333333333333336,
+     "J2": 58.333333333333336
+    },
+    "coverage": 0.513888888888889,
+    "direction": 2.8333333333333335,
+    "instrument": 2.1666666666666665,
+    "primary_match": "第四条",
+    "primary_match_votes": 5,
+    "other_matches": [
+     "第六条",
+     "第十七条",
+     "第十四条",
+     "第十六条",
+     "第十一条",
+     "第十五条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第五条",
+    "score": 36.666666666666664,
+    "sd": 19.407902170679517,
+    "by_judge": {
+     "J1": 26.666666666666668,
+     "J2": 46.666666666666664
+    },
+    "coverage": 0.375,
+    "direction": 1.6666666666666667,
+    "instrument": 1.1666666666666667,
+    "primary_match": "第四条",
+    "primary_match_votes": 5,
+    "other_matches": [
+     "第五条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第六条",
+    "score": 0.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 0.0,
+     "J2": 0.0
+    },
+    "coverage": 0.0,
+    "direction": 0.0,
+    "instrument": 0.0,
+    "primary_match": null,
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第七条",
+    "score": 35.0,
+    "sd": 5.477225575051659,
+    "by_judge": {
+     "J1": 30.000000000000004,
+     "J2": 40.0
+    },
+    "coverage": 0.24999999999999997,
+    "direction": 2.0,
+    "instrument": 2.0,
+    "primary_match": "第十四条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第四条",
+     "第一条",
+     "第二十四条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第八条",
+    "score": 0.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 0.0,
+     "J2": 0.0
+    },
+    "coverage": 0.0,
+    "direction": 0.0,
+    "instrument": 0.0,
+    "primary_match": "第十四条",
+    "primary_match_votes": 3,
+    "other_matches": [
+     "第二十三条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第九条",
+    "score": 66.0,
+    "sd": 7.589466384404109,
+    "by_judge": {
+     "J1": 72.0,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.6,
+    "direction": 3.0,
+    "instrument": 3.0,
+    "primary_match": "第七条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第八条",
+     "第十四条",
+     "第十条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十条",
+    "score": 11.666666666666666,
+    "sd": 18.34847859269718,
+    "by_judge": {
+     "J1": 23.333333333333332,
+     "J2": 0.0
+    },
+    "coverage": 0.08333333333333333,
+    "direction": 0.6666666666666666,
+    "instrument": 0.6666666666666666,
+    "primary_match": null,
+    "primary_match_votes": 4,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十一条",
+    "score": 32.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 32.0,
+     "J2": 32.0
+    },
+    "coverage": 0.19999999999999998,
+    "direction": 2.0,
+    "instrument": 2.0,
+    "primary_match": "第七条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十二条",
+     "第十四条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十二条",
+    "score": 100.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 100.0,
+     "J2": 100.0
+    },
+    "coverage": 1.0,
+    "direction": 4.0,
+    "instrument": 4.0,
+    "primary_match": "第十六条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十七条"
+    ],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十三条",
+    "score": 42.5,
+    "sd": 8.215838362577491,
+    "by_judge": {
+     "J1": 35.0,
+     "J2": 50.0
+    },
+    "coverage": 0.375,
+    "direction": 2.0,
+    "instrument": 2.0,
+    "primary_match": "第七条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第十六条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十四条",
+    "score": 79.16666666666667,
+    "sd": 4.915960401250875,
+    "by_judge": {
+     "J1": 83.33333333333333,
+     "J2": 75.0
+    },
+    "coverage": 0.7916666666666666,
+    "direction": 3.3333333333333335,
+    "instrument": 3.0,
+    "primary_match": "第十条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十一条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十五条",
+    "score": 95.0,
+    "sd": 3.872983346207417,
+    "by_judge": {
+     "J1": 97.5,
+     "J2": 92.5
+    },
+    "coverage": 0.9166666666666666,
+    "direction": 4.0,
+    "instrument": 4.0,
+    "primary_match": "第十二条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "一致"
+   },
+   {
+    "ref_no": "第十六条",
+    "score": 30.000000000000004,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 30.000000000000004,
+     "J2": 30.000000000000004
+    },
+    "coverage": 0.16666666666666666,
+    "direction": 2.0,
+    "instrument": 2.0,
+    "primary_match": "第三条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十一条",
+     "第二十四条"
+    ],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十七条",
+    "score": 65.83333333333333,
+    "sd": 16.857243744653708,
+    "by_judge": {
+     "J1": 71.66666666666667,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.5833333333333334,
+    "direction": 3.1666666666666665,
+    "instrument": 3.0,
+    "primary_match": "第十九条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第十八条",
+    "score": 41.666666666666664,
+    "sd": 20.412414523193153,
+    "by_judge": {
+     "J1": 33.333333333333336,
+     "J2": 50.0
+    },
+    "coverage": 0.4166666666666667,
+    "direction": 1.6666666666666667,
+    "instrument": 1.6666666666666667,
+    "primary_match": "第十二条",
+    "primary_match_votes": 5,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第十九条",
+    "score": 46.25,
+    "sd": 7.373940601876314,
+    "by_judge": {
+     "J1": 39.99999999999999,
+     "J2": 52.5
+    },
+    "coverage": 0.3541666666666667,
+    "direction": 2.5,
+    "instrument": 2.5,
+    "primary_match": "第二十一条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十条",
+    "score": 0.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 0.0,
+     "J2": 0.0
+    },
+    "coverage": 0.0,
+    "direction": 0.0,
+    "instrument": 0.0,
+    "primary_match": null,
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十一条",
+    "score": 66.5,
+    "sd": 0.5477225575051661,
+    "by_judge": {
+     "J1": 67.0,
+     "J2": 66.0
+    },
+    "coverage": 0.65,
+    "direction": 3.0,
+    "instrument": 2.5,
+    "primary_match": "第二十二条",
+    "primary_match_votes": 6,
+    "other_matches": [
+     "第二十一条"
+    ],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第二十二条",
+    "score": 58.333333333333336,
+    "sd": 4.082482904638634,
+    "by_judge": {
+     "J1": 56.666666666666664,
+     "J2": 60.00000000000001
+    },
+    "coverage": 0.5,
+    "direction": 2.8333333333333335,
+    "instrument": 2.8333333333333335,
+    "primary_match": "第二十三条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   },
+   {
+    "ref_no": "第二十三条",
+    "score": 0.0,
+    "sd": 0.0,
+    "by_judge": {
+     "J1": 0.0,
+     "J2": 0.0
+    },
+    "coverage": 0.0,
+    "direction": 0.0,
+    "instrument": 0.0,
+    "primary_match": null,
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "差异较大"
+   },
+   {
+    "ref_no": "第二十四条",
+    "score": 71.66666666666667,
+    "sd": 33.26659986633239,
+    "by_judge": {
+     "J1": 43.333333333333336,
+     "J2": 100.0
+    },
+    "coverage": 0.5833333333333334,
+    "direction": 3.5,
+    "instrument": 3.8333333333333335,
+    "primary_match": "第二十五条",
+    "primary_match_votes": 6,
+    "other_matches": [],
+    "band": "部分一致"
+   }
+  ]
+ },
+ "pooled_inter_judge": {
+  "n": 72,
+  "pearson_r": 0.8790299607756005,
+  "icc_a1": 0.8731785728356992,
+  "mean_abs_diff": 9.6875
+ },
+ "validation_problems": [
+  "draft/J2/1/第十条: E3 score=None"
+ ],
+ "paired_bootstrap": {
+  "sim_minus_draft": {
+   "mean_diff": 7.041666666666665,
+   "ci95": [
+    -3.4583333333333357,
+    17.72934027777777
+   ],
+   "resamples": 10000,
+   "seed": 20261129
+  },
+  "sim_minus_deepsyn": {
+   "mean_diff": 19.902777777777775,
+   "ci95": [
+    9.159635416666667,
+    30.645920138888886
+   ],
+   "resamples": 10000,
+   "seed": 20261129
+  }
+ }
+}
